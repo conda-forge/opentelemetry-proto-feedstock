@@ -1,13 +1,13 @@
 {% set name = "opentelemetry-proto" %}
-{% set version = "1.45.3" %}
+{% set version = "1.46.1" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/opentelemetry_proto-{{ version }}.tar.gz
-  sha256: 5dcb9235a521ad06cdcf0931aa4c2bd51e620967925b567311a92180b79c9b49
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name | replace('-', '_') }}-{{ version }}.tar.gz
+  sha256: a7548cab4c5211b75ca87f8cc8a49dff19d2f70785fd7074833604401e5b4234
 
 build:
   noarch: python
